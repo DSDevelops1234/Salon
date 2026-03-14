@@ -1,0 +1,93 @@
+
+> temp-app@0.1.0 build
+> next build
+
+  ▲ Next.js 14.2.35
+  - Environments: .env.local
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+
+Failed to compile.
+
+./app/about/page.tsx
+51:19  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+144:19  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./app/admin/bookings/page.tsx
+9:44  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+14:6  Warning: React Hook useEffect has a missing dependency: 'fetchBookings'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/admin/page.tsx
+18:56  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+45:6  Warning: React Hook useEffect has a missing dependency: 'supabase'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+51:72  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./app/admin/reviews/page.tsx
+9:42  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+14:6  Warning: React Hook useEffect has a missing dependency: 'fetchReviews'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/admin/services/page.tsx
+10:44  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+15:6  Warning: React Hook useEffect has a missing dependency: 'fetchServices'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+34:73  Error: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./app/admin/staff/page.tsx
+10:38  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+15:6  Warning: React Hook useEffect has a missing dependency: 'fetchStaff'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/api/send-confirmation/route.ts
+62:12  Error: 'err' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/blog/page.tsx
+5:46  Error: 'Sparkles' is defined but never used.  @typescript-eslint/no-unused-vars
+108:17  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+151:21  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./app/book/page.tsx
+28:44  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+29:38  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+123:19  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+294:27  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./app/contact/page.tsx
+5:59  Error: 'Share2' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/dashboard/page.tsx
+14:36  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+15:10  Error: 'profile' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+15:42  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+16:44  Error: Unexpected any. Specify a different type.  @typescript-eslint/no-explicit-any
+38:6  Warning: React Hook useEffect has missing dependencies: 'router' and 'supabase'. Either include them or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/gallery/page.tsx
+54:15  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./app/services/page.tsx
+6:10  Error: 'Check' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./app/signup/page.tsx
+9:53  Error: 'Check' is defined but never used.  @typescript-eslint/no-unused-vars
+20:9  Error: 'router' is assigned a value but never used.  @typescript-eslint/no-unused-vars
+
+./components/GalleryPreview.tsx
+66:15  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./components/Hero.tsx
+97:15  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./components/Navbar.tsx
+3:10  Error: 'useState' is defined but never used.  @typescript-eslint/no-unused-vars
+7:10  Error: 'motion' is defined but never used.  @typescript-eslint/no-unused-vars
+
+./components/ServicesPreview.tsx
+79:17  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./components/Testimonials.tsx
+90:21  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./components/WhyChooseUs.tsx
+38:15  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/basic-features/eslint#disabling-rules
